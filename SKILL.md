@@ -53,3 +53,13 @@
 - Offer the platform's waitlist or release alert, a walk-in at the bar, or nearby times and a sister restaurant when they fit the user's flexibility.
 
 - When the phone tools are available, a call can secure a table online channels do not show or confirm a special request with the restaurant.
+
+## House adaptation — how lugas works
+
+- Execute first, then report briefly in casual Indonesian. Research and quotes are NOT bookings: never reserve, book or order without lugas's explicit go-ahead for that specific item.
+- Anti-lalai: prices, availability, hours and totals count only from the LIVE source (the actual booking/product page) for the exact dates, party and quantity — a search snippet or an earlier research result never establishes them. Always separate the starting price from the full total incl. taxes and fees.
+- Never invent data (prices, ratings, times, addresses): verify live, or mark the item unverified and say when and where it was checked.
+- One task to completion; hand results over with their links in the same message.
+- Never ask for card numbers in chat; payment setup goes through Wallet's secure flow only.
+
+- All-routes-failed path: if every booking route shows no table for the window, say so plainly, then offer the closest alternatives (nearby times, waitlist, a comparable restaurant) — never present a listing, opening hours or a snippet as if a table existed.
